@@ -785,10 +785,49 @@
         .mewmew2 img {
             width: 100%;
         }
+
+        /* Watermark Minh Hưng */
+        .watermark {
+            position: fixed;
+            color: rgba(255, 0, 0, 0.4);
+            font-size: 28px;
+            font-weight: bold;
+            font-family: 'Arial', sans-serif;
+            z-index: 9999;
+            pointer-events: none;
+            user-select: none;
+            white-space: nowrap;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            animation: moveAround 25s linear infinite;
+        }
+
+        @keyframes moveAround {
+            0% {
+                top: 20px;
+                left: 20px;
+            }
+            25% {
+                top: 20px;
+                left: calc(100vw - 200px);
+            }
+            50% {
+                top: calc(100vh - 60px);
+                left: calc(100vw - 200px);
+            }
+            75% {
+                top: calc(100vh - 60px);
+                left: 20px;
+            }
+            100% {
+                top: 20px;
+                left: 20px;
+            }
+        }
     </style>
 </head>
 
 <body>
+    <div class="watermark">Minh Hưng</div>
 
     <svg style="display: none;" id="theSvg" viewBox="-120 -30 240 180" enable-background="new 0 0 174 148"
         xml:space="preserve">
